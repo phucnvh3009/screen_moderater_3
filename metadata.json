@@ -1,0 +1,6 @@
+{
+  "name": "EventHub Moderator Portal",
+  "description": "A high-fidelity midnight cyber command centre portal for EventHub moderators. Manage pending event applications, review safe seating capacities, inspect registered ticket tiers, and vet live organizer credentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
